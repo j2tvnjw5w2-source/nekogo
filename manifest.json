@@ -1,0 +1,15 @@
+{
+ "name": "ねこ語ほんやく",
+ "short_name": "ねこ語",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#ffc93c",
+ "theme_color": "#ffc93c",
+ "icons": [
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
